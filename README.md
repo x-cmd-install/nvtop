@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 157 · **Open PRs**: 7 · **Closed issues**: 262 · **Open issues**: 84 · **Commits**: 1004
+- **Releases**: 25 · **Merged PRs**: 157 · **Open PRs**: 8 · **Closed issues**: 262 · **Open issues**: 84 · **Commits**: 1004
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 20 | 1 | 2 | 0 | 0 |
-| last60d | 2026-09-29 | 1 | 31 | 3 | 7 | 0 | 0 |
-| 90d | 2026-08-30 | 1 | 36 | 5 | 10 | 0 | 0 |
-| last180d | 2026-06-01 | 1 | 53 | 7 | 15 | 2 | 0 |
-| 360d | 2025-12-03 | 4 | 72 | 7 | 33 | 11 | 0 |
-| last720d | 2024-12-08 | 5 | 98 | 7 | 62 | 30 | 521 |
+| 30d | 2026-10-30 | 1 | 20 | 2 | 2 | 0 | 153 |
+| last60d | 2026-09-30 | 1 | 30 | 4 | 7 | 0 | 167 |
+| 90d | 2026-08-31 | 1 | 36 | 6 | 10 | 0 | 219 |
+| last180d | 2026-06-02 | 1 | 53 | 8 | 15 | 2 | 256 |
+| 360d | 2025-12-04 | 4 | 72 | 8 | 33 | 11 | 328 |
+| last720d | 2024-12-09 | 5 | 97 | 8 | 62 | 30 | 521 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for nvtop lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:30:39Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:46:01Z._
