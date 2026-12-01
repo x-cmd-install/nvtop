@@ -26,13 +26,13 @@ Total: **34,553** lines of code across **120** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.5 / 10**
+Overall score: **4.7 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (2/10) — Found 1/4 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.4.0` (2026-11-08)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 11,183 · **Forks**: 467 · **Open issues**: 346 · **Contributors**: 105
+- **Stars**: 11,187 · **Forks**: 469 · **Open issues**: 346 · **Contributors**: 105
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 159 · **Open PRs**: 7 · **Closed issues**: 262 · **Open issues**: 84 · **Commits**: 1023
+- **Releases**: 25 · **Merged PRs**: 160 · **Open PRs**: 7 · **Closed issues**: 262 · **Open issues**: 84 · **Commits**: 1025
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 21 | 2 | 2 | 0 | 170 |
-| last60d | 2026-10-01 | 1 | 32 | 4 | 6 | 0 | 184 |
-| 90d | 2026-09-01 | 1 | 38 | 5 | 10 | 0 | 236 |
-| last180d | 2026-06-03 | 1 | 55 | 7 | 15 | 2 | 273 |
-| 360d | 2025-12-05 | 4 | 74 | 7 | 32 | 11 | 345 |
-| last720d | 2024-12-10 | 5 | 99 | 7 | 62 | 30 | 524 |
+| 30d | 2026-11-01 | 1 | 22 | 2 | 2 | 0 | 171 |
+| last60d | 2026-10-02 | 1 | 33 | 4 | 6 | 0 | 185 |
+| 90d | 2026-09-02 | 1 | 39 | 4 | 10 | 0 | 237 |
+| last180d | 2026-06-04 | 1 | 56 | 7 | 15 | 2 | 274 |
+| 360d | 2025-12-06 | 4 | 75 | 7 | 32 | 11 | 346 |
+| last720d | 2024-12-11 | 5 | 100 | 7 | 62 | 30 | 526 |
 
 ## Release assets
 
@@ -70,6 +70,25 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [nvtop-3.4.0-aarch64.AppImage](https://github.com/Syllo/nvtop/releases/download/3.4.0/nvtop-3.4.0-aarch64.AppImage) | 1.3 MiB | `other` |
 | [nvtop-3.4.0-x86_64.AppImage](https://github.com/Syllo/nvtop/releases/download/3.4.0/nvtop-3.4.0-x86_64.AppImage) | 1.3 MiB | `other` |
+
+## Distribution status
+
+Reported by **95** distros on [repology.org](https://repology.org/project/nvtop). **28** are ✅ on the latest upstream release, **51** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.2.0` | ⚠️ outdated |
+| Debian 14 | `3.2.0` | ⚠️ outdated |
+| Debian 13 | `3.2.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.2.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.0.2` | ⚠️ outdated |
+| Arch | `3.4.0` | ✅ latest |
+| Homebrew | `3.4.0` | ✅ latest |
+| Fedora rawhide | `3.4.0` | ✅ latest |
+| Nix unstable | `3.4.0` | ✅ latest |
+| Void | `3.4.0` | ✅ latest |
+| Alpine edge | `3.3.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.4.0` | ✅ latest |
 
 ## Improve this data
 
@@ -80,4 +99,4 @@ Install metadata for nvtop lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:49:44Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:51:16Z._

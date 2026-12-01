@@ -26,13 +26,13 @@ x install nvtop
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.5 / 10**
+总评分: **4.7 / 10**
 
 评分最低的几项:
 
+- **Code-Review** (2/10) — Found 1/4 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
 
@@ -42,27 +42,27 @@ x install nvtop
 ## 发布
 
 - **最新版本**: `3.4.0` (2026-11-08)
-- **最近提交**: 2026-11-29
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 11,183 · **Fork**: 467 · **开放 issue**: 346 · **贡献者**: 105
+- **Star**: 11,187 · **Fork**: 469 · **开放 issue**: 346 · **贡献者**: 105
 
 ## 累计统计
 
-- **发布数**: 25 · **已合并 PR**: 159 · **开放 PR**: 7 · **已关闭 issue**: 262 · **开放 issue**: 84 · **提交数**: 1023
+- **发布数**: 25 · **已合并 PR**: 160 · **开放 PR**: 7 · **已关闭 issue**: 262 · **开放 issue**: 84 · **提交数**: 1025
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 21 | 2 | 2 | 0 | 170 |
-| last60d | 2026-10-01 | 1 | 32 | 4 | 6 | 0 | 184 |
-| 90d | 2026-09-01 | 1 | 38 | 5 | 10 | 0 | 236 |
-| last180d | 2026-06-03 | 1 | 55 | 7 | 15 | 2 | 273 |
-| 360d | 2025-12-05 | 4 | 74 | 7 | 32 | 11 | 345 |
-| last720d | 2024-12-10 | 5 | 99 | 7 | 62 | 30 | 524 |
+| 30d | 2026-11-01 | 1 | 22 | 2 | 2 | 0 | 171 |
+| last60d | 2026-10-02 | 1 | 33 | 4 | 6 | 0 | 185 |
+| 90d | 2026-09-02 | 1 | 39 | 4 | 10 | 0 | 237 |
+| last180d | 2026-06-04 | 1 | 56 | 7 | 15 | 2 | 274 |
+| 360d | 2025-12-06 | 4 | 75 | 7 | 32 | 11 | 346 |
+| last720d | 2024-12-11 | 5 | 100 | 7 | 62 | 30 | 526 |
 
 ## Release 资产
 
@@ -70,6 +70,25 @@ x install nvtop
 |------|-----:|----------|
 | [nvtop-3.4.0-aarch64.AppImage](https://github.com/Syllo/nvtop/releases/download/3.4.0/nvtop-3.4.0-aarch64.AppImage) | 1.3 MiB | `other` |
 | [nvtop-3.4.0-x86_64.AppImage](https://github.com/Syllo/nvtop/releases/download/3.4.0/nvtop-3.4.0-x86_64.AppImage) | 1.3 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/nvtop) 上共有 **95** 个发行版报告此项目。**28** 个 ✅ 已是最新上游版本，**51** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `3.2.0` | ⚠️ outdated |
+| Debian 14 | `3.2.0` | ⚠️ outdated |
+| Debian 13 | `3.2.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.2.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.0.2` | ⚠️ outdated |
+| Arch | `3.4.0` | ✅ latest |
+| Homebrew | `3.4.0` | ✅ latest |
+| Fedora rawhide | `3.4.0` | ✅ latest |
+| Nix unstable | `3.4.0` | ✅ latest |
+| Void | `3.4.0` | ✅ latest |
+| Alpine edge | `3.3.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.4.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -80,4 +99,4 @@ nvtop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:49:44Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:51:18Z._
