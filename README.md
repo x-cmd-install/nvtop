@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,187 · **Forks**: 469 · **Open issues**: 346 · **Contributors**: 105
+- **Stars**: 11,190 · **Forks**: 469 · **Open issues**: 347 · **Contributors**: 105
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 160 · **Open PRs**: 7 · **Closed issues**: 262 · **Open issues**: 84 · **Commits**: 1025
+- **Releases**: 25 · **Merged PRs**: 160 · **Open PRs**: 8 · **Closed issues**: 262 · **Open issues**: 85 · **Commits**: 1025
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 22 | 2 | 2 | 0 | 171 |
-| last60d | 2026-10-02 | 1 | 33 | 4 | 6 | 0 | 185 |
-| 90d | 2026-09-02 | 1 | 39 | 4 | 10 | 0 | 237 |
-| last180d | 2026-06-04 | 1 | 56 | 7 | 15 | 2 | 274 |
-| 360d | 2025-12-06 | 4 | 75 | 7 | 32 | 11 | 346 |
-| last720d | 2024-12-11 | 5 | 100 | 7 | 62 | 30 | 526 |
+| 30d | 2026-11-02 | 1 | 22 | 3 | 2 | 1 | 171 |
+| last60d | 2026-10-03 | 1 | 33 | 5 | 6 | 1 | 185 |
+| 90d | 2026-09-03 | 1 | 39 | 5 | 10 | 1 | 237 |
+| last180d | 2026-06-05 | 1 | 55 | 8 | 15 | 3 | 274 |
+| 360d | 2025-12-07 | 4 | 75 | 8 | 32 | 12 | 346 |
+| last720d | 2024-12-12 | 5 | 100 | 8 | 62 | 30 | 523 |
 
 ## Release assets
 
@@ -70,25 +70,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [nvtop-3.4.0-aarch64.AppImage](https://github.com/Syllo/nvtop/releases/download/3.4.0/nvtop-3.4.0-aarch64.AppImage) | 1.3 MiB | `other` |
 | [nvtop-3.4.0-x86_64.AppImage](https://github.com/Syllo/nvtop/releases/download/3.4.0/nvtop-3.4.0-x86_64.AppImage) | 1.3 MiB | `other` |
-
-## Distribution status
-
-Reported by **95** distros on [repology.org](https://repology.org/project/nvtop). **28** are ✅ on the latest upstream release, **51** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.2.0` | ⚠️ outdated |
-| Debian 14 | `3.2.0` | ⚠️ outdated |
-| Debian 13 | `3.2.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.2.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.0.2` | ⚠️ outdated |
-| Arch | `3.4.0` | ✅ latest |
-| Homebrew | `3.4.0` | ✅ latest |
-| Fedora rawhide | `3.4.0` | ✅ latest |
-| Nix unstable | `3.4.0` | ✅ latest |
-| Void | `3.4.0` | ✅ latest |
-| Alpine edge | `3.3.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.4.0` | ✅ latest |
 
 ## Improve this data
 
@@ -99,4 +80,4 @@ Install metadata for nvtop lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:51:16Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:44:07Z._
