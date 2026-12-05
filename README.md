@@ -14,11 +14,11 @@ x install nvtop
 
 ## Code insight
 
-Total: **34,553** lines of code across **120** files in the top 5 languages.
+Total: **34,555** lines of code across **120** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 26,225 | 3,417 | 3,786 | 64 |
+| C | 26,227 | 3,417 | 3,786 | 64 |
 | CHeader | 4,712 | 2,852 | 1,097 | 38 |
 | CMake | 1,335 | 335 | 225 | 15 |
 | ObjectiveC | 693 | 137 | 124 | 2 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.4.0` (2026-11-08)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-04
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 11,195 · **Forks**: 470 · **Open issues**: 347 · **Contributors**: 105
+- **Stars**: 11,198 · **Forks**: 470 · **Open issues**: 348 · **Contributors**: 106
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 160 · **Open PRs**: 11 · **Closed issues**: 262 · **Open issues**: 85 · **Commits**: 1025
+- **Releases**: 25 · **Merged PRs**: 161 · **Open PRs**: 11 · **Closed issues**: 262 · **Open issues**: 86 · **Commits**: 1027
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 21 | 6 | 2 | 1 | 171 |
-| last60d | 2026-10-05 | 1 | 33 | 7 | 5 | 1 | 185 |
-| 90d | 2026-09-05 | 1 | 38 | 8 | 9 | 1 | 237 |
-| last180d | 2026-06-07 | 1 | 55 | 11 | 15 | 3 | 274 |
-| 360d | 2025-12-09 | 4 | 75 | 11 | 32 | 12 | 346 |
-| last720d | 2024-12-14 | 5 | 99 | 11 | 61 | 29 | 520 |
+| 30d | 2026-11-05 | 1 | 22 | 6 | 2 | 2 | 172 |
+| last60d | 2026-10-06 | 1 | 33 | 7 | 5 | 2 | 186 |
+| 90d | 2026-09-06 | 1 | 39 | 8 | 9 | 2 | 238 |
+| last180d | 2026-06-08 | 1 | 56 | 11 | 15 | 4 | 275 |
+| 360d | 2025-12-10 | 4 | 76 | 11 | 32 | 13 | 347 |
+| last720d | 2024-12-15 | 5 | 100 | 11 | 61 | 30 | 520 |
 
 ## Release assets
 
@@ -70,6 +70,25 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [nvtop-3.4.0-aarch64.AppImage](https://github.com/Syllo/nvtop/releases/download/3.4.0/nvtop-3.4.0-aarch64.AppImage) | 1.3 MiB | `other` |
 | [nvtop-3.4.0-x86_64.AppImage](https://github.com/Syllo/nvtop/releases/download/3.4.0/nvtop-3.4.0-x86_64.AppImage) | 1.3 MiB | `other` |
+
+## Distribution status
+
+Reported by **95** distros on [repology.org](https://repology.org/project/nvtop). **30** are ✅ on the latest upstream release, **49** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.2.0` | ⚠️ outdated |
+| Debian 14 | `3.2.0` | ⚠️ outdated |
+| Debian 13 | `3.2.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.2.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.0.2` | ⚠️ outdated |
+| Arch | `3.4.0` | ✅ latest |
+| Homebrew | `3.4.0` | ✅ latest |
+| Fedora rawhide | `3.4.0` | ✅ latest |
+| Nix unstable | `3.4.0` | ✅ latest |
+| Void | `3.4.0` | ✅ latest |
+| Alpine edge | `3.4.0` | ✅ latest |
+| openSUSE Tumbleweed | `3.4.0` | ✅ latest |
 
 ## Improve this data
 
@@ -80,4 +99,4 @@ Install metadata for nvtop lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:59:20Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:22:30Z._
