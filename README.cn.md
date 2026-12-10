@@ -47,22 +47,22 @@ x install nvtop
 
 ## 流行度
 
-- **Star**: 11,206 · **Fork**: 473 · **开放 issue**: 348 · **贡献者**: 110
+- **Star**: 11,208 · **Fork**: 473 · **开放 issue**: 348 · **贡献者**: 110
 
 ## 累计统计
 
-- **发布数**: 25 · **已合并 PR**: 170 · **开放 PR**: 3 · **已关闭 issue**: 264 · **开放 issue**: 84 · **提交数**: 1080
+- **发布数**: 25 · **已合并 PR**: 170 · **开放 PR**: 4 · **已关闭 issue**: 264 · **开放 issue**: 84 · **提交数**: 1080
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 27 | 1 | 3 | 1 | 190 |
-| last60d | 2026-10-10 | 1 | 38 | 2 | 6 | 1 | 223 |
-| 90d | 2026-09-10 | 1 | 48 | 2 | 10 | 1 | 270 |
-| last180d | 2026-06-12 | 1 | 65 | 3 | 16 | 3 | 319 |
-| 360d | 2025-12-14 | 4 | 83 | 3 | 33 | 12 | 389 |
-| last720d | 2024-12-19 | 5 | 107 | 3 | 62 | 28 | 569 |
+| 30d | 2026-11-10 | 0 | 26 | 2 | 3 | 1 | 190 |
+| last60d | 2026-10-11 | 1 | 38 | 3 | 6 | 1 | 223 |
+| 90d | 2026-09-11 | 1 | 48 | 3 | 10 | 1 | 270 |
+| last180d | 2026-06-13 | 1 | 65 | 4 | 16 | 3 | 319 |
+| 360d | 2025-12-15 | 4 | 83 | 4 | 33 | 12 | 389 |
+| last720d | 2024-12-20 | 5 | 107 | 4 | 62 | 28 | 569 |
 
 ## Release 资产
 
@@ -70,6 +70,25 @@ x install nvtop
 |------|-----:|----------|
 | [nvtop-3.4.0-aarch64.AppImage](https://github.com/Syllo/nvtop/releases/download/3.4.0/nvtop-3.4.0-aarch64.AppImage) | 1.3 MiB | `other` |
 | [nvtop-3.4.0-x86_64.AppImage](https://github.com/Syllo/nvtop/releases/download/3.4.0/nvtop-3.4.0-x86_64.AppImage) | 1.3 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/nvtop) 上共有 **95** 个发行版报告此项目。**31** 个 ✅ 已是最新上游版本，**48** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `3.2.0` | ⚠️ outdated |
+| Debian 14 | `3.2.0` | ⚠️ outdated |
+| Debian 13 | `3.2.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.2.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.0.2` | ⚠️ outdated |
+| Arch | `3.4.0` | ✅ latest |
+| Homebrew | `3.4.0` | ✅ latest |
+| Fedora rawhide | `3.4.0` | ✅ latest |
+| Nix unstable | `3.4.0` | ✅ latest |
+| Void | `3.4.0` | ✅ latest |
+| Alpine edge | `3.4.0` | ✅ latest |
+| openSUSE Tumbleweed | `3.4.0` | ✅ latest |
 
 ## 改进这些数据
 
@@ -80,4 +99,4 @@ nvtop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T12:15:15Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T14:49:43Z._
