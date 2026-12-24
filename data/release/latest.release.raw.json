@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1554952,
       "digest": "sha256:4879bfc9fcd90bb1364ade9f0eff47aeb55f2ae4287e52235ee733a6b4a3cc10",
-      "download_count": 24,
+      "download_count": 31,
       "created_at": "2026-12-18T11:38:54Z",
       "updated_at": "2026-12-18T11:38:54Z",
       "browser_download_url": "https://github.com/Syllo/nvtop/releases/download/4.0.0/nvtop-4.0.0-aarch64.AppImage"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1575416,
       "digest": "sha256:7f7a0e7eb5d9302de61a7c63cf194d6736ba16935863363d16fcec6f11282408",
-      "download_count": 210,
+      "download_count": 260,
       "created_at": "2026-12-18T11:38:54Z",
       "updated_at": "2026-12-18T11:38:54Z",
       "browser_download_url": "https://github.com/Syllo/nvtop/releases/download/4.0.0/nvtop-4.0.0-x86_64.AppImage"
