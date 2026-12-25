@@ -1,20 +1,5 @@
-- repo: deepin_25
-  subrepo: main
-  srcname: nvtop
-  binnames:
-    - nvtop
-  visiblename: nvtop
-  version: 3.0.2
-  origversion: 3.0.2-1
-  status: legacy
-  maintainers:
-    - pkg-nvidia-devel@lists.alioth.debian.org
-    - anbe@debian.org
-    - maxime.schmitt91@gmail.com
-  categories:
-    - contrib/utils
-- repo: devuan_4_0
-  subrepo: chimaera/contrib
+- repo: pardus_21
+  subrepo: contrib
   srcname: nvtop
   binnames:
     - nvtop
@@ -28,61 +13,8 @@
     - maxime.schmitt91@gmail.com
   categories:
     - contrib/misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: nvtop
-  binnames:
-    - nvtop
-  visiblename: nvtop
-  version: 3.2.0
-  origversion: 3.2.0-2
-  status: outdated
-  maintainers:
-    - pkg-nvidia-devel@lists.alioth.debian.org
-    - anbe@debian.org
-    - maxime.schmitt91@gmail.com
-  categories:
-    - misc
-- repo: mx_21
-  subrepo: ahs
-  srcname: nvtop
-  binnames:
-    - nvtop
-  visiblename: nvtop
-  version: 3.0.1
-  origversion: 3.0.1-1~mx21+1
-  status: outdated
-  maintainers:
-    - stevep@mxlinux.org
-    - anbe@debian.org
-    - maxime.schmitt91@gmail.com
-  categories:
-    - contrib/utils
-- repo: starkos
-  subrepo: extra
-  srcname: nvtop
-  visiblename: nvtop
-  version: 4.0.0
-  origversion: 4.0.0-1
-  status: newest
-  summary: GPUs process monitoring for AMD, Intel and NVIDIA
-  maintainers:
-    - starkos@disroot.org
-- repo: t2
-  srcname: nvtop
-  visiblename: nvtop
-  version: 4.0.0
-  origversion: null
-  status: newest
-  summary: GPU and accelerator process monitor
-  maintainers:
-    - d0tmike@pm.me
-  licenses:
-    - GPL3
-  categories:
-    - extra/graphic
-- repo: deepin_25
-  subrepo: community
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: nvtop
   binnames:
     - nvtop
@@ -94,19 +26,32 @@
     - pkg-nvidia-devel@lists.alioth.debian.org
     - anbe@debian.org
     - maxime.schmitt91@gmail.com
-- repo: ubuntu_20_04
-  subrepo: focal/multiverse
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
   srcname: nvtop
   binnames:
     - nvtop
   visiblename: nvtop
-  version: 1.0.0
-  origversion: 1.0.0-1ubuntu2
+  version: 3.2.0
+  origversion: 3.2.0-1
   status: outdated
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
+    - pkg-nvidia-devel@lists.alioth.debian.org
+    - anbe@debian.org
+    - maxime.schmitt91@gmail.com
   categories:
-    - multiverse/misc
+    - misc
+- repo: pclinuxos
+  srcname: nvtop
+  visiblename: nvtop
+  version: 3.4.0
+  origversion: 3.4.0-1pclos2026
+  status: outdated
+  summary: GPU process monitoring for AMD, Intel and NVIDIA
+  categories:
+    - System/X11
 - repo: aerynos
   srcname: nvtop
   visiblename: nvtop
@@ -214,9 +159,9 @@
   srcname: nvtop
   binname: nvtop
   visiblename: nvtop
-  version: 3.4.0
-  origversion: 3.4.0-1
-  status: outdated
+  version: 4.0.0
+  origversion: 4.0.0-1
+  status: newest
   summary: GPUs process monitoring for AMD, Intel and NVIDIA
   licenses:
     - GPL-3.0-or-later
@@ -317,6 +262,21 @@
     - maxime.schmitt91@gmail.com
   categories:
     - misc
+- repo: debian_experimental
+  subrepo: experimental/main
+  srcname: nvtop
+  binnames:
+    - nvtop
+  visiblename: nvtop
+  version: 4.0.0
+  origversion: 4.0.0-1
+  status: newest
+  maintainers:
+    - pkg-nvidia-devel@lists.alioth.debian.org
+    - anbe@debian.org
+    - maxime.schmitt91@gmail.com
+  categories:
+    - misc
 - repo: deepin_23
   subrepo: main
   srcname: nvtop
@@ -332,6 +292,64 @@
     - maxime.schmitt91@gmail.com
   categories:
     - contrib/utils
+- repo: deepin_25
+  subrepo: main
+  srcname: nvtop
+  binnames:
+    - nvtop
+  visiblename: nvtop
+  version: 3.0.2
+  origversion: 3.0.2-1
+  status: legacy
+  maintainers:
+    - pkg-nvidia-devel@lists.alioth.debian.org
+    - anbe@debian.org
+    - maxime.schmitt91@gmail.com
+  categories:
+    - contrib/utils
+- repo: deepin_25
+  subrepo: community
+  srcname: nvtop
+  binnames:
+    - nvtop
+  visiblename: nvtop
+  version: 3.2.0
+  origversion: 3.2.0-1
+  status: outdated
+  maintainers:
+    - pkg-nvidia-devel@lists.alioth.debian.org
+    - anbe@debian.org
+    - maxime.schmitt91@gmail.com
+- repo: devuan_4_0
+  subrepo: chimaera/contrib
+  srcname: nvtop
+  binnames:
+    - nvtop
+  visiblename: nvtop
+  version: 1.1.0
+  origversion: 1.1.0-1
+  status: outdated
+  maintainers:
+    - pkg-nvidia-devel@lists.alioth.debian.org
+    - anbe@debian.org
+    - maxime.schmitt91@gmail.com
+  categories:
+    - contrib/misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: nvtop
+  binnames:
+    - nvtop
+  visiblename: nvtop
+  version: 3.2.0
+  origversion: 3.2.0-2
+  status: outdated
+  maintainers:
+    - pkg-nvidia-devel@lists.alioth.debian.org
+    - anbe@debian.org
+    - maxime.schmitt91@gmail.com
+  categories:
+    - misc
 - repo: epel_8
   srcname: nvtop
   visiblename: nvtop
@@ -406,20 +424,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: updates
-  srcname: nvtop
-  binnames:
-    - nvtop
-  visiblename: nvtop
-  version: 3.2.0
-  origversion: 3.2.0-3.fc41
-  status: outdated
-  summary: GPU process monitoring for various devices
-  licenses:
-    - GPL-3.0-or-later and BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: release
   srcname: nvtop
   binnames:
@@ -428,6 +432,20 @@
   version: 3.1.0
   origversion: 3.1.0-3.fc41
   status: legacy
+  summary: GPU process monitoring for various devices
+  licenses:
+    - GPL-3.0-or-later and BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: updates
+  srcname: nvtop
+  binnames:
+    - nvtop
+  visiblename: nvtop
+  version: 3.2.0
+  origversion: 3.2.0-3.fc41
+  status: outdated
   summary: GPU process monitoring for various devices
   licenses:
     - GPL-3.0-or-later and BSD-3-Clause
@@ -842,6 +860,21 @@
   summary: GPUs process monitoring for AMD, Intel and NVIDIA
   licenses:
     - GPL-3.0-or-later
+- repo: mx_21
+  subrepo: ahs
+  srcname: nvtop
+  binnames:
+    - nvtop
+  visiblename: nvtop
+  version: 3.0.1
+  origversion: 3.0.1-1~mx21+1
+  status: outdated
+  maintainers:
+    - stevep@mxlinux.org
+    - anbe@debian.org
+    - maxime.schmitt91@gmail.com
+  categories:
+    - contrib/utils
 - repo: nix_unstable
   srcname: nvtop
   visiblename: nvtop
@@ -931,60 +964,6 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
-- repo: pardus_21
-  subrepo: contrib
-  srcname: nvtop
-  binnames:
-    - nvtop
-  visiblename: nvtop
-  version: 1.1.0
-  origversion: 1.1.0-1
-  status: outdated
-  maintainers:
-    - pkg-nvidia-devel@lists.alioth.debian.org
-    - anbe@debian.org
-    - maxime.schmitt91@gmail.com
-  categories:
-    - contrib/misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: nvtop
-  binnames:
-    - nvtop
-  visiblename: nvtop
-  version: 3.2.0
-  origversion: 3.2.0-1
-  status: outdated
-  maintainers:
-    - pkg-nvidia-devel@lists.alioth.debian.org
-    - anbe@debian.org
-    - maxime.schmitt91@gmail.com
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: nvtop
-  binnames:
-    - nvtop
-  visiblename: nvtop
-  version: 3.2.0
-  origversion: 3.2.0-1
-  status: outdated
-  maintainers:
-    - pkg-nvidia-devel@lists.alioth.debian.org
-    - anbe@debian.org
-    - maxime.schmitt91@gmail.com
-  categories:
-    - misc
-- repo: pclinuxos
-  srcname: nvtop
-  visiblename: nvtop
-  version: 3.4.0
-  origversion: 3.4.0-1pclos2026
-  status: outdated
-  summary: GPU process monitoring for AMD, Intel and NVIDIA
-  categories:
-    - System/X11
 - repo: pisi_main
   subrepo: main
   srcname: util/admin/nvtop
@@ -1179,6 +1158,42 @@
     - anton@samokhvalov.xyz
   categories:
     - bin
+- repo: starkos
+  subrepo: extra
+  srcname: nvtop
+  visiblename: nvtop
+  version: 4.0.0
+  origversion: 4.0.0-1
+  status: newest
+  summary: GPUs process monitoring for AMD, Intel and NVIDIA
+  maintainers:
+    - starkos@disroot.org
+- repo: t2
+  srcname: nvtop
+  visiblename: nvtop
+  version: 4.0.0
+  origversion: null
+  status: newest
+  summary: GPU and accelerator process monitor
+  maintainers:
+    - d0tmike@pm.me
+  licenses:
+    - GPL3
+  categories:
+    - extra/graphic
+- repo: ubuntu_20_04
+  subrepo: focal/multiverse
+  srcname: nvtop
+  binnames:
+    - nvtop
+  visiblename: nvtop
+  version: 1.0.0
+  origversion: 1.0.0-1ubuntu2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - multiverse/misc
 - repo: ubuntu_22_04
   subrepo: jammy/multiverse
   srcname: nvtop
