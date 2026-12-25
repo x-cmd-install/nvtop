@@ -14,15 +14,15 @@ x install nvtop
 
 ## Code insight
 
-Total: **59,196** lines of code across **171** files in the top 5 languages.
+Total: **61,491** lines of code across **173** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 42,645 | 5,590 | 5,143 | 88 |
-| CHeader | 5,415 | 3,452 | 1,277 | 49 |
-| Cpp | 4,166 | 485 | 351 | 10 |
-| Python | 2,320 | 191 | 226 | 4 |
-| CMake | 2,277 | 441 | 273 | 20 |
+| C | 44,855 | 6,001 | 5,348 | 90 |
+| CHeader | 5,423 | 3,463 | 1,277 | 49 |
+| Cpp | 4,192 | 485 | 354 | 10 |
+| Python | 2,329 | 193 | 227 | 4 |
+| CMake | 2,309 | 442 | 275 | 20 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.0.0` (2026-12-18)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-24
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 11,239 · **Forks**: 479 · **Open issues**: 352 · **Contributors**: 112
+- **Stars**: 11,240 · **Forks**: 479 · **Open issues**: 352 · **Contributors**: 113
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 188 · **Open PRs**: 4 · **Closed issues**: 335 · **Open issues**: 17 · **Commits**: 1168
+- **Releases**: 26 · **Merged PRs**: 192 · **Open PRs**: 2 · **Closed issues**: 337 · **Open issues**: 15 · **Commits**: 1178
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 32 | 3 | 3 | 3 | 143 |
-| last60d | 2026-10-25 | 2 | 51 | 3 | 6 | 3 | 284 |
-| 90d | 2026-09-25 | 2 | 63 | 4 | 10 | 3 | 302 |
-| last180d | 2026-06-27 | 2 | 80 | 4 | 17 | 4 | 382 |
-| 360d | 2025-12-29 | 5 | 101 | 4 | 44 | 4 | 457 |
-| last720d | 2025-01-03 | 6 | 124 | 4 | 84 | 9 | 653 |
+| 30d | 2026-11-25 | 1 | 36 | 1 | 4 | 2 | 149 |
+| last60d | 2026-10-26 | 2 | 55 | 1 | 7 | 2 | 290 |
+| 90d | 2026-09-26 | 2 | 67 | 2 | 11 | 2 | 308 |
+| last180d | 2026-06-28 | 2 | 84 | 2 | 18 | 3 | 388 |
+| 360d | 2025-12-30 | 5 | 105 | 2 | 43 | 3 | 463 |
+| last720d | 2025-01-04 | 6 | 128 | 2 | 85 | 8 | 663 |
 
 ## Release assets
 
@@ -73,7 +73,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **97** distros on [repology.org](https://repology.org/project/nvtop). **15** are ✅ on the latest upstream release, **65** are ⚠️ on an older version.
+Reported by **98** distros on [repology.org](https://repology.org/project/nvtop). **17** are ✅ on the latest upstream release, **64** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -99,4 +99,4 @@ Install metadata for nvtop lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:39:17Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:57:48Z._
