@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,246 · **Forks**: 479 · **Open issues**: 352 · **Contributors**: 113
+- **Stars**: 11,245 · **Forks**: 477 · **Open issues**: 352 · **Contributors**: 113
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 196 · **Open PRs**: 2 · **Closed issues**: 339 · **Open issues**: 13 · **Commits**: 1189
+- **Releases**: 26 · **Merged PRs**: 196 · **Open PRs**: 2 · **Closed issues**: 340 · **Open issues**: 12 · **Commits**: 1189
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 40 | 1 | 4 | 2 | 156 |
-| last60d | 2026-10-27 | 2 | 59 | 1 | 7 | 2 | 297 |
-| 90d | 2026-09-27 | 2 | 71 | 2 | 11 | 2 | 315 |
-| last180d | 2026-06-29 | 2 | 88 | 2 | 17 | 3 | 395 |
-| 360d | 2025-12-31 | 5 | 109 | 2 | 43 | 3 | 470 |
-| last720d | 2025-01-05 | 6 | 132 | 2 | 86 | 7 | 674 |
+| 30d | 2026-11-27 | 1 | 39 | 1 | 5 | 1 | 156 |
+| last60d | 2026-10-28 | 2 | 59 | 1 | 8 | 1 | 297 |
+| 90d | 2026-09-28 | 2 | 70 | 2 | 12 | 1 | 315 |
+| last180d | 2026-06-30 | 2 | 88 | 2 | 18 | 2 | 395 |
+| 360d | 2026-01-01 | 5 | 109 | 2 | 44 | 2 | 470 |
+| last720d | 2025-01-06 | 6 | 132 | 2 | 87 | 6 | 674 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for nvtop lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:35:25Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:27:57Z._
