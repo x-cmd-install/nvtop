@@ -14,15 +14,15 @@ x install nvtop
 
 ## Code insight
 
-Total: **62,968** lines of code across **174** files in the top 5 languages.
+Total: **63,319** lines of code across **174** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 45,370 | 6,098 | 5,376 | 90 |
-| CHeader | 5,463 | 3,516 | 1,287 | 50 |
+| C | 45,695 | 6,101 | 5,400 | 90 |
+| CHeader | 5,474 | 3,516 | 1,288 | 50 |
 | Cpp | 5,101 | 573 | 420 | 10 |
 | Python | 2,329 | 196 | 227 | 4 |
-| CMake | 2,310 | 442 | 275 | 20 |
+| CMake | 2,325 | 442 | 276 | 20 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.0.0` (2026-12-18)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-27
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 11,245 · **Forks**: 477 · **Open issues**: 352 · **Contributors**: 113
+- **Stars**: 11,248 · **Forks**: 478 · **Open issues**: 352 · **Contributors**: 113
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 196 · **Open PRs**: 2 · **Closed issues**: 340 · **Open issues**: 12 · **Commits**: 1189
+- **Releases**: 26 · **Merged PRs**: 197 · **Open PRs**: 3 · **Closed issues**: 340 · **Open issues**: 12 · **Commits**: 1193
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 39 | 1 | 5 | 1 | 156 |
-| last60d | 2026-10-28 | 2 | 59 | 1 | 8 | 1 | 297 |
-| 90d | 2026-09-28 | 2 | 70 | 2 | 12 | 1 | 315 |
-| last180d | 2026-06-30 | 2 | 88 | 2 | 18 | 2 | 395 |
-| 360d | 2026-01-01 | 5 | 109 | 2 | 44 | 2 | 470 |
-| last720d | 2025-01-06 | 6 | 132 | 2 | 87 | 6 | 674 |
+| 30d | 2026-11-28 | 1 | 40 | 2 | 5 | 1 | 119 |
+| last60d | 2026-10-29 | 2 | 60 | 2 | 7 | 1 | 298 |
+| 90d | 2026-09-29 | 2 | 71 | 3 | 12 | 1 | 313 |
+| last180d | 2026-07-01 | 2 | 89 | 3 | 18 | 2 | 397 |
+| 360d | 2026-01-02 | 5 | 110 | 3 | 44 | 2 | 473 |
+| last720d | 2025-01-07 | 6 | 133 | 3 | 87 | 6 | 678 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for nvtop lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:27:57Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:20:03Z._
