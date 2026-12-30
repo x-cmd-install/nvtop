@@ -47,12 +47,12 @@ Total: **64,883** lines of code across **177** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 39 | 2 | 5 | 1 | 130 |
-| last60d | 2026-10-30 | 2 | 61 | 2 | 7 | 1 | 309 |
-| 90d | 2026-09-30 | 2 | 71 | 3 | 12 | 1 | 324 |
-| last180d | 2026-07-02 | 2 | 90 | 3 | 18 | 2 | 408 |
-| 360d | 2026-01-03 | 5 | 111 | 3 | 44 | 2 | 484 |
-| last720d | 2025-01-08 | 6 | 134 | 3 | 87 | 6 | 690 |
+| 30d | 2026-11-30 | 1 | 37 | 2 | 5 | 1 | 130 |
+| last60d | 2026-10-31 | 2 | 60 | 2 | 7 | 1 | 309 |
+| 90d | 2026-10-01 | 2 | 71 | 3 | 11 | 1 | 324 |
+| last180d | 2026-07-03 | 2 | 89 | 3 | 18 | 2 | 408 |
+| 360d | 2026-01-04 | 5 | 111 | 3 | 44 | 2 | 484 |
+| last720d | 2025-01-09 | 6 | 134 | 3 | 87 | 6 | 690 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for nvtop lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:56:19Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:12:21Z._
