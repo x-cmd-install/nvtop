@@ -14,15 +14,25 @@ x install nvtop
 
 ## 代码洞察
 
-合计: **64,883** 行代码（覆盖前 5 种语言、共 **177** 个文件）。
+合计: **65,031** 行代码（覆盖前 5 种语言、共 **177** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 47,108 | 6,247 | 5,525 | 92 |
+| C | 47,256 | 6,264 | 5,547 | 92 |
 | CHeader | 5,546 | 3,569 | 1,308 | 51 |
 | Cpp | 5,134 | 576 | 428 | 10 |
 | CMake | 2,347 | 443 | 278 | 20 |
 | Python | 2,347 | 196 | 229 | 4 |
+
+## OpenSSF Scorecard 评分
+
+总评分: **4.6 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (1/10) — Found 1/8 approved changesets -- score normalized to 1
+- **Packaging** (-1/10) — packaging workflow not detected
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
 
@@ -31,35 +41,35 @@ x install nvtop
 
 ## 发布
 
-- **最新版本**: `4.0.0` (2026-12-18)
-- **最近提交**: 2026-12-28
+- **最新版本**: `4.1.0` (2026-12-30)
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 11,248 · **Fork**: 479 · **开放 issue**: 352 · **贡献者**: 113
+- **Star**: 11,248 · **Fork**: 480 · **开放 issue**: 353 · **贡献者**: 114
 
 ## 累计统计
 
-- **发布数**: 26 · **已合并 PR**: 198 · **开放 PR**: 3 · **已关闭 issue**: 340 · **开放 issue**: 12 · **提交数**: 1205
+- **发布数**: 27 · **已合并 PR**: 199 · **开放 PR**: 5 · **已关闭 issue**: 340 · **开放 issue**: 13 · **提交数**: 1210
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 37 | 2 | 5 | 1 | 130 |
-| last60d | 2026-10-31 | 2 | 60 | 2 | 7 | 1 | 309 |
-| 90d | 2026-10-01 | 2 | 71 | 3 | 11 | 1 | 324 |
-| last180d | 2026-07-03 | 2 | 89 | 3 | 18 | 2 | 408 |
-| 360d | 2026-01-04 | 5 | 111 | 3 | 44 | 2 | 484 |
-| last720d | 2025-01-09 | 6 | 134 | 3 | 87 | 6 | 690 |
+| 30d | 2026-12-01 | 2 | 38 | 4 | 5 | 2 | 134 |
+| last60d | 2026-11-01 | 3 | 61 | 4 | 7 | 2 | 313 |
+| 90d | 2026-10-02 | 3 | 72 | 5 | 11 | 2 | 328 |
+| last180d | 2026-07-04 | 3 | 90 | 5 | 18 | 3 | 412 |
+| 360d | 2026-01-05 | 6 | 112 | 5 | 44 | 3 | 488 |
+| last720d | 2025-01-10 | 7 | 135 | 5 | 87 | 7 | 695 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [nvtop-4.0.0-aarch64.AppImage](https://github.com/Syllo/nvtop/releases/download/4.0.0/nvtop-4.0.0-aarch64.AppImage) | 1.5 MiB | `other` |
-| [nvtop-4.0.0-x86_64.AppImage](https://github.com/Syllo/nvtop/releases/download/4.0.0/nvtop-4.0.0-x86_64.AppImage) | 1.5 MiB | `other` |
+| [nvtop-4.1.0-aarch64.AppImage](https://github.com/Syllo/nvtop/releases/download/4.1.0/nvtop-4.1.0-aarch64.AppImage) | 1.5 MiB | `other` |
+| [nvtop-4.1.0-x86_64.AppImage](https://github.com/Syllo/nvtop/releases/download/4.1.0/nvtop-4.1.0-x86_64.AppImage) | 1.5 MiB | `other` |
 
 ## 改进这些数据
 
@@ -70,4 +80,4 @@ nvtop 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:12:22Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:17:20Z._
