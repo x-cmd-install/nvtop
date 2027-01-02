@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1575432,
       "digest": "sha256:7adcff693fc1265a50d5989b13cb0ce5dd5a83e5c5d776c84c2c2be995a4a1f1",
-      "download_count": 17,
+      "download_count": 20,
       "created_at": "2026-12-30T11:26:16Z",
       "updated_at": "2026-12-30T11:26:18Z",
       "browser_download_url": "https://github.com/Syllo/nvtop/releases/download/4.1.0/nvtop-4.1.0-aarch64.AppImage"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1595896,
       "digest": "sha256:d8c5cb60cbdb92b9d5d55bb6c6ea0bbf9031ebc7c2d4dc1d51358dc1f05ebe38",
-      "download_count": 120,
+      "download_count": 163,
       "created_at": "2026-12-30T11:26:16Z",
       "updated_at": "2026-12-30T11:26:18Z",
       "browser_download_url": "https://github.com/Syllo/nvtop/releases/download/4.1.0/nvtop-4.1.0-x86_64.AppImage"
@@ -114,8 +114,8 @@
   "body": "# New in this release\r\n\r\n## Target support\r\n\r\n- NVIDIA GPUs driven by the `nouveau` driver - @Syllo\r\n\r\n## Improvements\r\n\r\n- Interface:\r\n  - Hide the main function bar (`--no-function-bar`) - @Syllo\r\n  - Show process elapsed time and CPU time - @Syllo\r\n  - Support a default `[Device]` configuration section for all GPUs - @Syllo\r\n  - Default charts changed in the setup window apply to all GPUs - @Syllo\r\n- Power management:\r\n  - Let idle devices sleep after inactivity, in setup or with `--sleep-after` - @Syllo\r\n  - Shared runtime PM pacing for AMD, Intel and nouveau; AMD GPUs can suspend while monitored - @Syllo\r\n- AMDGPU:\r\n  - PCIe throughput reads off by default on older GPUs; enable with `--amdgpu-pcie-bw` - @Syllo\r\n- Intel:\r\n  - Fan speed percentage from hwmon `fan1_input`/`fan1_max`, falling back to `pwm1` - @juanhuttemann\r\n- Snapshot:\r\n  - Reserved memory and firmware-reserved regions in JSON - @Syllo\r\n  - Process CPU and elapsed times in JSON - @Syllo\r\n  - Default charts in JSON - @Syllo\r\n- Documentation:\r\n  - Add a CSV export guide for recordings - @Chorispora\r\n  - Clarify PCIe RX/TX traffic direction - @Syllo\r\n\r\n# Fixes\r\n\r\n- Iluvatar:\r\n  - Report a PCI bus ID that fits and normalise it - @stezpy, @Syllo\r\n- Interface:\r\n  - Right-align N/A in process utilization columns - @Syllo\r\n\r\n# Misc\r\n\r\n- README: add Homebrew installation - @Syllo\r\n- Configuration: read indented keys under sections - @Syllo\r\n- CMake: look for libudev and libsystemd only when a backend needs them - @Syllo\r\n- CI: run tests with `_FORTIFY_SOURCE=3` - @Syllo\r\n- Tests: tolerate scheduling delays in the out-of-phase aggregator test - @Syllo\r\n- Snap: update the ghostty link - @Syllo\r\n\r\n**Full Changelog**: https://github.com/Syllo/nvtop/compare/4.0.0...4.1.0",
   "reactions": {
     "url": "https://api.github.com/repos/Syllo/nvtop/releases/503826211/reactions",
-    "total_count": 6,
-    "+1": 5,
+    "total_count": 7,
+    "+1": 6,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
